@@ -1,5 +1,4 @@
 # Design Simple Sensor Circuit (Aug 2025)
-[[Design Simple Sensor Circuit]]
-sustainability in Bangladesh.
+![[Design Simple Sensor Circuit]]
 # Circuit Design with Cadence Virtuoso and Verilog (Jun - Aug 2025)
 – Circuit Designing, Layout Design, and Verification of Logic gates and various Analog Circuits.
